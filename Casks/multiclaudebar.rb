@@ -1,6 +1,6 @@
 cask "multiclaudebar" do
-  version "1.0"
-  sha256 "87fb7d480e30eea9562d132d405eff69cfe980cc19de7a9cb042b26dbabd6149"
+  version "1.1"
+  sha256 "93daf29c5d52565f287eee86e4d15c0b87565f268206e8b5cc25e17ed30506b1"
 
   url "https://github.com/skoroapps-hq/MultiClaudeBar/releases/download/v#{version}/MultiClaudeBar-#{version}.zip"
   name "MultiClaudeBar"
